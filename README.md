@@ -67,7 +67,7 @@ MAX активируется файлом лицензии от владельц
 2. Подключите AdsPower и выберите профили, в которых выполнен вход в Threads.
 3. Настройте аккаунты и откройте нужные разделы.
 
-Manager сообщает о доступном обновлении — когда скачать и установить, решаете вы.
+Threads Manager сообщает о доступном обновлении — когда скачать и установить, решаете вы.
 
 По вопросам доступа и лицензии: [@Vintezo в Telegram](https://t.me/Vintezo).
 
@@ -122,6 +122,6 @@ MAX is activated with a license file issued by the app owner. You can download a
 2. Connect AdsPower and select profiles already signed in to Threads.
 3. Set up your accounts and open the sections you need.
 
-Manager can notify you about an update; you choose when to download and install it.
+Threads Manager can notify you about an update; you choose when to download and install it.
 
 For access and licensing questions: [@Vintezo on Telegram](https://t.me/Vintezo).
